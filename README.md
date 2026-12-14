@@ -4,6 +4,8 @@
 
 Comecei construindo sites e hoje trabalho com IA aplicada a operações enterprise na Accenture. Na Piligrin e na V2G, junto engenharia, dados, marketing e vendas. Meu ponto de partida é entender onde o trabalho trava e construir algo que a gente consiga testar de ponta a ponta.
 
+**[Testar o Jev no navegador](https://victorcabralnsilva.github.io/applied-ai-portfolio/)** · Compare a seleção por regras e por IA em três briefings fictícios.
+
 ## Engenharia na prática
 
 - **Jev — avaliação de referências.** Um classificador offline e um adaptador de LLM usam o mesmo formato de saída. O código valida os IDs e mantém título e URL ligados ao catálogo original. O SQLite reaproveita buscas equivalentes. Orientei o piloto original e seus critérios de avaliação. [Código](https://github.com/VictorCabralNSilva/applied-ai-portfolio/blob/main/demos/jev.py)
@@ -13,7 +15,7 @@ Comecei construindo sites e hoje trabalho com IA aplicada a operações enterpri
 - **Conciliação de leads e vendas.** Identificadores explícitos ligam clique, lead e venda confirmada no escopo do anunciante. Casos ambíguos ficam sem atribuição. [Código e testes](https://github.com/VictorCabralNSilva/applied-ai-portfolio/blob/main/integracoes.md#conciliação-de-leads-e-vendas)
 - **Motor de decisões de mídia.** Guia para reproduzir o projeto público da equipe V2G, com métricas fictícias, recomendações estruturadas e crédito ao autor. [Guia](https://github.com/VictorCabralNSilva/applied-ai-portfolio/blob/main/motor-de-midia.md)
 
-**Como conferir.** O portfólio tem seis demos em Python com dados fictícios, exemplos de falha reproduzíveis e 21 testes automatizados. [Decisões técnicas](https://github.com/VictorCabralNSilva/applied-ai-portfolio/blob/main/arquitetura.md) · [Testes](https://github.com/VictorCabralNSilva/applied-ai-portfolio/tree/main/tests)
+**Como conferir.** O portfólio tem seis demos em Python com dados fictícios, exemplos de falha reproduzíveis e testes automatizados. [Decisões técnicas](https://github.com/VictorCabralNSilva/applied-ai-portfolio/blob/main/arquitetura.md) · [Testes](https://github.com/VictorCabralNSilva/applied-ai-portfolio/tree/main/tests)
 
 ## In English
 
